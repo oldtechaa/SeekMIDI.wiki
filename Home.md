@@ -6,6 +6,6 @@ SeekMIDI is written in Perl and uses Gtk+2 and Cairo for its GUI, and MIDI-Perl 
 
 We are nearing a first release, but we can't promise anything right away. Stay tuned!
 
-We'll be updating this wiki as we get more settled into Github after moving from Bitbucket. We'll get the issue tracker set up before that.
+We'll be updating this wiki as we get more settled into Github after moving from Bitbucket.
 
 Thanks for coming!
