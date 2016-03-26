@@ -12,10 +12,8 @@ Install dependencies listed below in the format Upstream/Debian/Arch (may be dif
 
  * [Cairo-Perl/libcairo-perl/cairo-perl](http://search.cpan.org/CPAN/authors/id/X/XA/XAOC/Gtk2-1.2498.tar.gz). (Included with Gtk2-Perl sources.)
 
- * [Locale::gettext/liblocale-gettext-perl/perl-locale-gettext](http://search.cpan.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz).
-
  * [Perl/perl5/perl](www.perl.org). (This should be included in most distributions.)
 
-The top four dependencies can be downloaded from [CPAN](www.cpan.org).
+The top two dependencies can be downloaded from [CPAN](www.cpan.org). Cairo is included in Gtk2-Perl. Eventually, we will require [Locale::gettext/liblocale-gettext-perl/perl-locale-gettext](http://search.cpan.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz).
 
 Once set up, run "perl SeekMIDI.pl" in the folder containing SeekMIDI to run the program.
