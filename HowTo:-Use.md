@@ -1,0 +1,1 @@
+To use SeekMIDI, simply [run]() the program, then, using the main widget, plot the notes you'd like in your song, and finally enter a filename in the top text entry and click "Save". This saves your MIDI file in the current directory as the filename you specified.
