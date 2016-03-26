@@ -1,1 +1,3 @@
 To use SeekMIDI, simply [run](https://github.com/oldtechaa/SeekMIDI/wiki/HowTo:-Install-and-Run) the program, then, using the main widget, plot the notes you'd like in your song, and finally enter a filename in the top text entry and click "Save". This saves your MIDI file as the file you entered either in the current directory if not preceded by a path or in the absolute path if specified.
+
+Please note that all notes are set to a volume of 127 (on a scale of 0 to 127), an empty filename value will have unexpected results, and that the main widget does not have guides on the sides to tell you the cell-to-time or the cell-to-note correspondence.
