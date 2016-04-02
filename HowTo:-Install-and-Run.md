@@ -14,6 +14,6 @@ Install dependencies listed below in the format Upstream/Debian/Arch (may be dif
 
  * [Perl/perl5/perl](www.perl.org). (This should be included in most distributions.)
 
-The top three dependencies can be downloaded from [CPAN](www.cpan.org). MIDI-Perl is now included in the source distribution. Eventually, we may require [Locale::gettext/liblocale-gettext-perl/perl-locale-gettext](http://search.cpan.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz).
+The top three dependencies can be downloaded from [CPAN](https://www.cpan.org). MIDI-Perl is now included in the source distribution. Eventually, we may require [Locale::gettext/liblocale-gettext-perl/perl-locale-gettext](http://search.cpan.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz).
 
 Once set up, run "perl SeekMIDI.pl" in the folder containing SeekMIDI to run the program.
