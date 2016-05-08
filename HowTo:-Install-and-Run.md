@@ -12,7 +12,7 @@ Install dependencies listed below in the format Upstream/Debian/Arch (may be dif
 
  * [Pango/libpango-perl/pango-perl](https://cpan.metacpan.org/authors/id/X/XA/XAOC/Pango-1.227.tar.gz).
 
- * [Perl/perl5/perl](https://www.perl.org). (This should be included in most distributions.)
+ * [Perl/perl5/perl](http://www.cpan.org/src/5.0/perl-5.22.2.tar.gz). (This should be included in most distributions.)
 
 The top three dependencies can be downloaded from [CPAN](https://www.cpan.org). MIDI-Perl is now included in the source distribution. Eventually, we may require [Locale::gettext/liblocale-gettext-perl/perl-locale-gettext](http://search.cpan.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz).
 
