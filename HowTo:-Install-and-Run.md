@@ -1,6 +1,6 @@
 Currently, we don't have a streamlined install process. So here's how to install and run the program:
 
-To install, [download](https://github.com/oldtechaa/SeekMIDI/releases) the zip, then follow the instructions below:
+To install, clone master for the latest features, then follow the instructions below:
 
 ### How do I get set up? ###
 
@@ -16,4 +16,4 @@ Install dependencies listed below in the format Upstream/Debian/Arch (may be dif
 
 The top three dependencies can be downloaded from [CPAN](https://www.cpan.org). MIDI-Perl is now included in the source distribution. Eventually, we may require [Locale::gettext/liblocale-gettext-perl/perl-locale-gettext](http://search.cpan.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz).
 
-Once set up, run "perl SeekMIDI.pl" in the folder containing SeekMIDI to run the program.
+Once set up, run "perl bin/SeekMIDI.pl" in the folder containing SeekMIDI to run the program.
