@@ -4,7 +4,7 @@ SeekMIDI is a simple multi-channel graphical MIDI sequencer. It is similar to [S
 
 SeekMIDI is written in Perl and uses Gtk+2, Cairo, and Pango for its GUI, and MIDI-Perl for its MIDI output system. It is licensed GPLv3.
 
-We have released version 0.1.0. This is a sample release of some of the features.
+We recommend pulling from master, but you can also look at [our releases](https://github.com/oldtechaa/SeekMIDI/releases).
 
 We'll be updating this wiki as we add more features.
 
